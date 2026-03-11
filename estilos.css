@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+}
+.caja1{
+    background-color: aquamarine;
+    height: 100px;
+    width: 200px;
+    border: 3px solid rgb(148, 199, 141);
+    padding: 20px;
+    margin: 20px;
+    color: rgb(65, 92, 44);
+}
+.caja2{
+    background-color: rgb(182, 44, 140);
+    height: 100px;
+    width: 100px;
+    border: 3px dotted rgb(141, 70, 70);
+    padding: 30px;
+    margin: 5px;
+    color: rgb(119, 24, 24);
+}
